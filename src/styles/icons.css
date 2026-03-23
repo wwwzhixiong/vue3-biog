@@ -1,0 +1,41 @@
+/* Shoka Theme Icon Styles */
+/* 使用 emoji 作为图标替代 */
+
+.ic-home::before { content: '🏠'; }
+.ic-archive::before { content: '📚'; }
+.ic-tag::before { content: '🏷️'; }
+.ic-folder::before { content: '📁'; }
+.ic-calendar::before { content: '📅'; }
+.ic-pen::before { content: '✏️'; }
+.ic-clock::before { content: '⏱️'; }
+.ic-sun::before { content: '☀️'; }
+.ic-github::before { content: '🐙'; }
+.ic-twitter::before { content: '🐦'; }
+.ic-cloud-music::before { content: '🎵'; }
+.ic-weibo::before { content: '📧'; }
+.ic-instagram::before { content: '📷'; }
+.ic-arrow-up::before { content: '⬆️'; }
+.ic-arrow-down::before { content: '⬇️'; }
+.ic-sakura::before { content: '🌸'; }
+.ic-search::before { content: '🔍'; }
+.ic-creative-commons::before { content: '📄'; }
+.ic-chart-area::before { content: '📊'; }
+.ic-coffee::before { content: '☕'; }
+
+.ic {
+  font-style: normal;
+  display: inline-block;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+/* 旋转动画 */
+.rotate {
+  animation: rotate 2s linear infinite;
+  display: inline-block;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

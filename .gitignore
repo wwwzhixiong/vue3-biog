@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output (CI builds on GitHub)
+dist/
+
+# Logs & local
+*.log
+.DS_Store
+.env
+.env.*
+
+# Editor
+.idea/
+.vscode/
